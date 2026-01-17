@@ -1,0 +1,9 @@
+D:\Course 19 - Full Real Project\Current Projects\Project\DVLD_Buisness\bin\Debug\DVLD_Buisness.dll
+D:\Course 19 - Full Real Project\Current Projects\Project\DVLD_Buisness\bin\Debug\DVLD_Buisness.pdb
+D:\Course 19 - Full Real Project\Current Projects\Project\DVLD_Buisness\bin\Debug\DVLD_DataAccess.dll
+D:\Course 19 - Full Real Project\Current Projects\Project\DVLD_Buisness\bin\Debug\DVLD_DataAccess.pdb
+D:\Course 19 - Full Real Project\Current Projects\Project\DVLD_Buisness\obj\Debug\DVLD_Buisness.csproj.AssemblyReference.cache
+D:\Course 19 - Full Real Project\Current Projects\Project\DVLD_Buisness\obj\Debug\DVLD_Buisness.csproj.CoreCompileInputs.cache
+D:\Course 19 - Full Real Project\Current Projects\Project\DVLD_Buisness\obj\Debug\DVLD_Bui.E5CEC4E3.Up2Date
+D:\Course 19 - Full Real Project\Current Projects\Project\DVLD_Buisness\obj\Debug\DVLD_Buisness.dll
+D:\Course 19 - Full Real Project\Current Projects\Project\DVLD_Buisness\obj\Debug\DVLD_Buisness.pdb
